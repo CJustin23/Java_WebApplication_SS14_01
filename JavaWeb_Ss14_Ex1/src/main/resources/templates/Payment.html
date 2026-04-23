@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Thanh toán</title>
+</head>
+<body>
+<h1>Trang thanh toán</h1>
+<form th:action="@{/payment/{orderId}/{walletId}(orderId=${order.id}, walletId=${wallet.id})}" method="post">
+    <button type="submit">Thanh toán</button>
+</form>
+</body>
+</html>
